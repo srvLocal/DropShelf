@@ -1,0 +1,25 @@
+# Created for DropShelf v1.0.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: SystemFix.DropShelf
+PackageVersion: 1.0.0
+InstallerLocale: en-US
+MinimumOSVersion: 10.0.17763.0
+InstallerType: exe
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+InstallerSwitches:
+  Silent: --silent --no-start
+  SilentWithProgress: --silent --no-start
+  InstallLocation: --dir "<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: DropShelf
+ReleaseDate: 2027-01-01
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/srvLocal/DropShelf/releases/download/v1.0.0/DropShelf-Setup.exe
+    InstallerSha256: 2CB3A0334DB6DDDF9A8D36B133F375B9DA99CA4FD227C603E97BA8F35B6D7C29
+ManifestType: installer
+ManifestVersion: 1.6.0

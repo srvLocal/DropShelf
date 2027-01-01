@@ -1,0 +1,30 @@
+# Created for DropShelf v1.0.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: SystemFix.DropShelf
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: SystemFix
+PublisherUrl: https://github.com/srvLocal
+PublisherSupportUrl: https://github.com/srvLocal/DropShelf/issues
+Author: SystemFix
+PackageName: DropShelf
+PackageUrl: https://github.com/srvLocal/DropShelf
+License: MIT
+LicenseUrl: https://github.com/srvLocal/DropShelf/blob/main/LICENSE
+ShortDescription: Tiny native macOS Dropover-style floating drag-and-drop file shelf for Windows 10/11.
+Description: DropShelf brings macOS's Dropover/Yoink-style floating file shelf to Windows 10 and 11 as a lightweight native utility (~189 KB) with zero global hooks, shake-while-dragging and screen-edge triggers, stack drag-out, clipboard image/text snippets, one-click ZIP archiving, customizable hotkeys, and game auto-detection.
+Moniker: dropshelf
+Tags:
+  - drag-and-drop
+  - dropover
+  - file-manager
+  - fluent-design
+  - macos
+  - productivity
+  - tray-app
+  - utility
+  - windows-11
+ReleaseNotesUrl: https://github.com/srvLocal/DropShelf/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

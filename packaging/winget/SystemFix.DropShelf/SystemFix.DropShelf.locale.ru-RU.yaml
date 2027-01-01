@@ -1,0 +1,27 @@
+# Created for DropShelf v1.0.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.6.0.schema.json
+
+PackageIdentifier: SystemFix.DropShelf
+PackageVersion: 1.0.0
+PackageLocale: ru-RU
+Publisher: SystemFix
+PublisherUrl: https://github.com/srvLocal
+PublisherSupportUrl: https://github.com/srvLocal/DropShelf/issues
+Author: SystemFix
+PackageName: DropShelf
+PackageUrl: https://github.com/srvLocal/DropShelf
+License: MIT
+LicenseUrl: https://github.com/srvLocal/DropShelf/blob/main/LICENSE
+ShortDescription: Лёгкая нативная плавающая полка для перетаскивания файлов (как macOS Dropover) для Windows 10/11.
+Description: DropShelf переносит плавающую полку в стиле macOS Dropover/Yoink на Windows 10 и 11 (~189 КБ, без глобальных хуков). Поддерживает вызов встряхиванием при перетаскивании и у края экрана, перетаскивание пачкой, заметки и картинки из буфера, создание ZIP в один клик, настраиваемые горячие клавиши и автопаузу в играх.
+Tags:
+  - drag-and-drop
+  - dropover
+  - macos
+  - utility
+  - windows-11
+  - перетаскивание
+  - файлы
+ReleaseNotesUrl: https://github.com/srvLocal/DropShelf/releases/tag/v1.0.0
+ManifestType: locale
+ManifestVersion: 1.6.0
